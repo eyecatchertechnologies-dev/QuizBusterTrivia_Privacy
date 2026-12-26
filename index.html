@@ -9,6 +9,7 @@
   main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; background: #fff; }
   h1 { margin: 0 0 4px; font-size: 30px; color: #0b1b4a; }
   h2 { margin: 32px 0 8px; font-size: 20px; color: #0b1b4a; }
+  h3 { margin: 18px 0 6px; font-size: 17px; color: #0b1b4a; }
   .meta { color: #5b6478; margin: 0 0 24px; }
   a { color: #1a5fd0; }
   ul { padding-left: 22px; }
@@ -22,60 +23,79 @@
 <body>
 <main>
 <h1>Quiz Buster Trivia – Privacy Policy</h1>
-<p class="meta">Effective date: 7 December 2026 (updated for pre-release 0.8) · Developer: Eyecatcher</p>
+<p class="meta">Effective date: 26 December 2026 (updated for version 1.1.4) · Developer: Eyecatcher Technologies</p>
 
-<p>This policy explains how the mobile game <strong>Quiz Buster Trivia</strong> (“the app”, “we”, “us”) handles information. Your game progress is saved on your device. We do not run our own servers. The Battlefield (online head-to-head battles) and its weekly leaderboard use an online game account provided by Unity Gaming Services, and advertising, sign-in and payments are provided by the other partners listed in section 3.</p>
+<p>This policy explains how the mobile game <strong>Quiz Buster Trivia</strong> (“the app”, “we”, “us”) handles information. Your game progress is saved on your device and, if you connect a sign-in and are 13 or over, also in a cloud save so you can move to a new phone. We do not run our own servers. Online play, leaderboards and the cloud save use an online game account provided by Unity Gaming Services, and advertising, sign-in and payments are provided by the other partners listed in section 4.</p>
 
 <h2>1. Age screen and how it changes the app</h2>
 <p>The first time you open the app, it asks your age with a slider. Only an age group is saved on your device (under 13, 13–15, or 16 and over). Your age itself is not saved or sent anywhere.</p>
 <ul>
-  <li><strong>Under 13:</strong> no advertising or analytics service is started, no advertising ID is used and video-for-reward offers are not shown. Facebook login is not offered. On the Battlefield, other players only see an automatically generated name (for example “Quizzer #4821”) and avatar, never a name you typed, and you see other players the same way.</li>
+  <li><strong>Under 13:</strong> no advertising or analytics service is started, no advertising ID is used and video-for-reward offers are not shown. Facebook login is not offered and progress is not uploaded to the cloud save. On the Battlefield and leaderboards, other players only see an automatically generated name (for example “Quizzer #4821”) and avatar, never a name you typed, and you see other players the same way. Your online status is not shared.</li>
   <li><strong>13 to 15:</strong> ads may be shown, but they are never personalised.</li>
   <li><strong>16 and over:</strong> you choose between personalised and non-personalised ads. You can change this at any time in <em>Settings → Ad Choices</em>.</li>
 </ul>
 <p>Our ad partners are told which group applies, including a child-directed (COPPA) signal for players under 13.</p>
 
 <h2>2. Information stored on your device</h2>
-<p>The app saves the following on your device only, so that your game works between sessions. We do not receive it.</p>
+<p>The app saves the following on your device so that your game works between sessions.</p>
 <ul>
   <li>Game progress: levels, XP, coins, rubies, streaks, achievements, stickers, challenges and settings.</li>
   <li>The player name, avatar, frame and title you choose, and a random player code made by the app.</li>
+  <li>Your friends list (their player codes, names, avatars, frames and Brain-O-Meter best scores), and the players you have blocked or reported.</li>
   <li>Your age group and, if you are 16 or over, your ad choice.</li>
   <li>Transaction IDs of in-app purchases, kept so that each purchase is credited only once, and whether you own the No Ads (Pro) pack.</li>
   <li>A copy of your Battlefield results for the current week.</li>
   <li>A short log of recent app errors, used only to help fix problems (it is erased by <em>Reset Progress</em>).</li>
 </ul>
-<p>You can erase this data at any time with <em>Settings → Reset Progress</em>, by clearing the app's data, or by uninstalling the app. If Android backup is switched on for your Google account, Android may include this data in your device backup. That backup is controlled by Google and your device settings.</p>
+<p>You can erase this data with <em>Settings → Reset Progress</em>, by clearing the app's data, or by uninstalling the app. If device backup (Android backup or iCloud Backup) is switched on, it may include this data. That backup is controlled by Google or Apple and your device settings.</p>
 
-<h2>3. Information handled by our partners</h2>
+<h2 id="online">3. Online features: cloud save, leaderboards, friends and battles</h2>
+<p>These features use a randomly generated player ID from Unity Gaming Services. They do not need your email address or phone number.</p>
+<h3>Cloud save (players aged 13 and over, optional)</h3>
+<p>If you connect Google Play Games, Apple Game Center or Facebook, your game progress is uploaded to Unity Cloud Save so that you can get it back on another phone. This includes the game data listed in section 2: progress, coins and rubies, your chosen name and avatar, player code, friends and blocked lists, and purchase transaction IDs. It does not include your age group, ad choice, or your sound, vibration and text-size settings. A previous copy may be kept as a backup. If the cloud copy and the phone differ, you are asked which one to keep. Without a connected sign-in, nothing is uploaded to the cloud save.</p>
+<h3>What other players can see</h3>
+<ul>
+  <li><strong>Level leaderboard:</strong> your shown name, avatar, frame, level and player code.</li>
+  <li><strong>Weekly Battlefield leaderboard:</strong> your shown name, avatar and weekly battle points.</li>
+  <li><strong>During a battle or invitation:</strong> your shown name, avatar, frame, level, title, player code, Brain-O-Meter best score and live battle score.</li>
+  <li><strong>Online status:</strong> while the game is open, it records the time you were last active against your player code, so that people who have added you as a friend can see whether you are online.</li>
+</ul>
+<p>For players under 13, the name and avatar are generated automatically, the level leaderboard does not include a frame or player code, the title is left out, and online status is not shared. You can block or report another player from their player card.</p>
+
+<h2>4. Information handled by our partners</h2>
 <p>These services collect and process data under their own privacy policies.</p>
 <div class="scroll">
 <table>
   <tr><th>Partner and service</th><th>Used for</th><th>Data it may process</th></tr>
   <tr>
-    <td>Unity Technologies – Unity LevelPlay (ironSource mediation and Ad Quality) and Unity Ads</td>
+    <td>Unity Technologies – Unity LevelPlay (ironSource mediation) and Unity Ads</td>
     <td>Showing optional rewarded videos and occasional full-screen ads to players aged 13 and over</td>
     <td>Advertising ID or app set ID, IP address and the approximate location derived from it, device model, operating system and language, how you interact with ads, and app usage related to ads. This data is used for ad delivery, measurement, ad quality and fraud prevention. Ads are personalised only for players aged 16 and over who choose personalised ads. The Android Privacy Sandbox Topics and Attribution features may also be used for that purpose. See <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's privacy policy</a>.</td>
   </tr>
   <tr>
-    <td>Unity Technologies – Unity Gaming Services (Authentication, Lobby, Leaderboards)</td>
-    <td>The Battlefield: online head-to-head battles and the weekly Battlefield leaderboard (only when you open the Battlefield)</td>
-    <td>A randomly generated player ID and sign-in session, the name and avatar shown to your opponent (an automatic name for players under 13), live battle scores during a match, and your weekly battle points with the shown name and avatar on the public Battlefield leaderboard. IP address and device details are processed to provide the service. If you link Facebook, your Facebook login is linked to this player ID. Weekly results are kept so prizes can be paid. You can delete this account with <em>Settings → Reset Progress</em>. See <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's privacy policy</a>.</td>
+    <td>Google – Google AdMob, as an ad source within Unity LevelPlay</td>
+    <td>Showing ads to players aged 13 and over</td>
+    <td>Advertising ID, IP address and the approximate location derived from it, device details and ad interactions, used for ad delivery, measurement and fraud prevention under the same age and ad-choice settings. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</td>
+  </tr>
+  <tr>
+    <td>Unity Technologies – Unity Gaming Services (Authentication, Cloud Save, Lobby, Leaderboards)</td>
+    <td>The online features in section 3</td>
+    <td>A randomly generated player ID and sign-in session, the information described in section 3, and the sign-in you connect (Google Play Games, Game Center or Facebook) linked to that player ID. IP address and device details are processed to provide the service. Weekly results are archived so prizes can be paid. See <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's privacy policy</a>.</td>
   </tr>
   <tr>
     <td>Meta – Facebook Login (players aged 13 and over, optional)</td>
-    <td>Linking your Battlefield account so it follows you to a new phone</td>
-    <td>When you tap Connect next to Facebook, Facebook shares your public profile ID and a login token with the app, which passes the token to Unity Authentication to link your account. We ask only for your public profile. The Facebook SDK is only started when you connect, with automatic app events and advertising-ID collection switched off. See <a href="https://www.facebook.com/privacy/policy/">Meta's privacy policy</a>.</td>
+    <td>Linking your game account so your progress follows you to a new phone</td>
+    <td>When you tap Connect next to Facebook, Facebook gives the app a login token that identifies you and may include basic public-profile details. The app passes the token to Unity Authentication to link your account. We ask only for your public profile. On iPhone and iPad the game uses Facebook Limited Login. The Facebook SDK is only started when you connect, with automatic app events and advertising-ID collection switched off. See <a href="https://www.facebook.com/privacy/policy/">Meta's privacy policy</a>.</td>
   </tr>
   <tr>
     <td>Apple – Game Center (iPhone and iPad)</td>
-    <td>Optional sign-in and achievements</td>
-    <td>Your Game Center profile and achievement progress, when you are signed in to Game Center. See <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</td>
+    <td>Sign-in, achievements and, if you connect it, the cloud save</td>
+    <td>Your Game Center profile and achievement progress, when you are signed in to Game Center. If you connect it in the game, a signed Game Center identity (including your Game Center player ID) is sent to Unity Authentication to link your account. See <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</td>
   </tr>
   <tr>
     <td>Google – Google Play Games</td>
-    <td>Optional sign-in and achievements</td>
-    <td>Your Play Games profile (gamer name, avatar, player ID) and achievement progress, when you sign in. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</td>
+    <td>Sign-in, achievements and, if you connect it, the cloud save</td>
+    <td>Your Play Games profile (gamer name, avatar, player ID) and achievement progress. Play Games may sign you in automatically when the game starts, depending on your device settings. If you connect it in the game, a sign-in code is sent to Unity Authentication to link your account. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</td>
   </tr>
   <tr>
     <td>Google – Google Play Billing (Android)</td>
@@ -93,9 +113,14 @@
     <td>Product IDs, prices and transaction details needed to complete and credit a purchase. See <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's privacy policy</a>.</td>
   </tr>
   <tr>
-    <td>Google – Google Analytics for Firebase</td>
+    <td>Google – Google Analytics for Firebase (Android)</td>
     <td>Understanding how the game is used so we can improve it (players aged 13 and over only)</td>
     <td>An app instance ID, app usage events (for example first open, sessions and screens viewed), device model, operating system, app version, and approximate country or region derived from IP address. Analytics never collects the advertising ID. It uses Google consent mode: ad-related signals are allowed only for players aged 16 and over who choose personalised ads. See <a href="https://policies.google.com/privacy">Google's privacy policy</a> and <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</td>
+  </tr>
+  <tr>
+    <td>Google – Firebase Cloud Messaging (Android)</td>
+    <td>Sending reminders, for example to keep your streak or about new events</td>
+    <td>Google may create an app installation identifier and messaging token and process basic device and app details. See <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</td>
   </tr>
   <tr>
     <td>Unity Technologies – Unity game engine</td>
@@ -104,47 +129,52 @@
   </tr>
 </table>
 </div>
-<p>You can also reset your advertising ID, or delete it, in your device settings (Android: <em>Settings → Google → Ads</em>, or <em>Settings → Security &amp; privacy → Privacy → Ads</em>).</p>
+<p>You can reset or delete your advertising ID in your Android settings (<em>Settings → Google → Ads</em>, or <em>Settings → Security &amp; privacy → Privacy → Ads</em>). On iPhone and iPad, the game does not show Apple's tracking permission request.</p>
+<p><strong>Notifications:</strong> the game may send you reminders, for example to keep your daily streak or to tell you about events. Your device may ask you to allow notifications. You can refuse, or turn them off at any time in your device settings.</p>
 
-<h2>4. Feedback emails</h2>
+<h2>5. Emails and sharing</h2>
 <p>If you tap <em>Feedback</em> in Settings, your email app opens with a message containing the game version, your player code, your device model, the OS version and, if the game has recorded any, its last few error messages (technical messages about app problems, which contain no personal details). Nothing is sent unless you choose to send it. If you do, we receive your email address and your message, and use them only to reply and improve the game.</p>
+<p>If you report a player, your email app opens with a message containing the reported player's shown name, player ID, player code and the reason, plus your player code. Nothing is sent unless you send it.</p>
+<p>If you use a Share button, the app opens the app or website you choose with a message about the game. That service handles what you post under its own policy.</p>
 
-<h2>5. What we do not collect</h2>
+<h2>6. What we do not collect</h2>
 <ul>
   <li>We do not ask for your real name, phone number, contacts, photos, precise location, camera or microphone.</li>
   <li>We do not sell your personal information. Players aged 16 and over can stop personalised ads at any time in <em>Settings → Ad Choices</em>. Choosing non-personalised ads also opts you out of the sale or sharing of your data for advertising under US state privacy laws.</li>
-  <li>We do not run our own servers. The only online account is the Battlefield account described in section 3, which uses a random ID, not your contact details.</li>
+  <li>We do not run our own servers. The only online account is the game account described in section 3, which uses a random ID, not your contact details.</li>
 </ul>
 
-<h2>6. Children</h2>
-<p>Quiz Buster Trivia is a general-audience trivia game that children may also play. Players under 13 are identified by the age screen. For them, no advertising or analytics service is started, no advertising ID is used, no personalised advertising takes place and Facebook login is not offered. They can play on the Battlefield, where only an automatically generated name and avatar are shown. We do not knowingly collect personal information from children. If you believe a child has sent us personal information, for example in a feedback email, contact us and we will delete it.</p>
+<h2>7. Children</h2>
+<p>Quiz Buster Trivia is a general-audience trivia game that children may also play. Players under 13 are identified by the age screen. For them, no advertising or analytics service is started, no advertising ID is used, no personalised advertising takes place, Facebook login is not offered and no cloud save is uploaded. They can play on the Battlefield and appear on leaderboards with an automatically generated name and avatar. A random player ID and game scores are still processed to run these features. We do not knowingly collect personal information from children. If you believe a child has sent us personal information, for example in a feedback email, contact us and we will delete it.</p>
 
-<h2>7. Security and retention</h2>
-<p>Data saved on your device stays there until you reset the game, clear its data or uninstall it. Our partners send data over encrypted connections and keep it according to their own policies, linked above.</p>
+<h2>8. Security and retention</h2>
+<p>Data saved on your device stays there until you reset the game, clear its data or uninstall it. The cloud save is kept until you delete it. Leaderboard entries, including the last-active record used for online status, stay until the leaderboard is reset or the entry is deleted; weekly Battlefield results are also archived. Data is sent over encrypted connections, and our partners keep it according to their own policies, linked above.</p>
 
-<h2>8. Your choices and rights</h2>
-<p>You can play without signing in to Google Play Games, Game Center or Facebook, and without playing on the Battlefield. You can change your ad choice in <em>Settings → Ad Choices</em>, reset your advertising ID, and erase all game data, including your online Battlefield account, with <em>Reset Progress</em>.</p>
-<p>Depending on where you live (for example under the GDPR, the UK GDPR, US state privacy laws or India's DPDP Act), you may have rights to access, correct or delete your personal data. Because we hold almost no data ourselves, most requests are handled by the partners in section 3. For anything we hold, such as a feedback email, contact us below.</p>
+<h2>9. Your choices and rights</h2>
+<p>You can play without connecting Google Play Games, Game Center or Facebook, and without playing on the Battlefield. You can change your ad choice in <em>Settings → Ad Choices</em>, reset your advertising ID, and delete your data as described below.</p>
+<p>Depending on where you live (for example under the GDPR, the UK GDPR, US state privacy laws or India's DPDP Act), you may have rights to access, correct or delete your personal data. Contact us for data connected with the game's online features or your emails. Data that our partners collect for their own purposes is handled under their policies.</p>
 
-<h2 id="delete-data">9. How to delete your account and data</h2>
-<p>You can delete your Quiz Buster Trivia data at any time, in the app or by email.</p>
-<p><strong>In the app (immediate):</strong></p>
+<h2 id="delete-data">10. How to delete your account and data</h2>
+<p>You can ask for your Quiz Buster Trivia data to be deleted in the app or by email.</p>
+<p><strong>In the app:</strong></p>
 <ul>
-  <li>Open <em>Settings → Reset Progress</em> and confirm.</li>
-  <li>This erases all game data saved on your device and deletes your online Battlefield account (your Unity Gaming Services player ID, shown name and avatar, and your scores on the Battlefield leaderboard). If you linked Facebook, the link to that account is removed with it.</li>
+  <li>Make sure you are online, then open <em>Settings → Reset Progress</em> and confirm.</li>
+  <li>This erases the game data saved on your device, and deletes your cloud save and your online game account (your Unity player ID and the sign-ins linked to it, including Facebook).</li>
+  <li>It also removes your entries from the current leaderboards (level, weekly Battlefield and online status). Results already archived from past weeks are not removed this way; email us if you want those removed.</li>
+  <li>If the game tells you that leaderboard entries could not be removed, email us as described below.</li>
 </ul>
-<p><strong>By email (if you no longer have the app):</strong></p>
+<p><strong>By email (also if you no longer have the app):</strong></p>
 <ul>
   <li>Email <a href="mailto:eyecatchertechnologies@gmail.com?subject=Quiz%20Buster%20Trivia%20-%20delete%20my%20data">eyecatchertechnologies@gmail.com</a> with the subject “Delete my data” and, if you have it, your player code (shown in <em>Settings</em> and in the game's Feedback emails).</li>
-  <li>We will delete your Battlefield account and leaderboard entries, and any feedback emails we hold, within 30 days and confirm by email.</li>
+  <li>We will delete your game account, cloud save, leaderboard entries and any emails we hold from you within 30 days, and confirm by email.</li>
 </ul>
-<p><strong>What is deleted and what may be kept:</strong> your Battlefield account, player ID, shown name, avatar, scores and our copies of your emails are deleted. Purchase records are kept by Google Play or Apple under their own policies, and data held by our advertising and analytics partners (section 3) is kept and deleted according to their policies – you can also reset or delete your advertising ID in your device settings. Data stored only on your device is removed when you reset the game or uninstall it.</p>
+<p><strong>What may be kept:</strong> purchase records are kept by Google Play or Apple under their own policies, and data held by our advertising and analytics partners (section 4) is kept and deleted according to their policies – you can also reset or delete your advertising ID in your device settings. Deleting your game data does not delete your Facebook, Google or Apple account.</p>
 
-<h2>10. Changes to this policy</h2>
+<h2>11. Changes to this policy</h2>
 <p>We may update this policy when the app changes. The new version will be posted on this page with a new effective date.</p>
 
-<h2>11. Contact</h2>
-<p>Eyecatcher – <a href="mailto:eyecatchertechnologies@gmail.com">eyecatchertechnologies@gmail.com</a></p>
+<h2>12. Contact</h2>
+<p>Eyecatcher Technologies – <a href="mailto:eyecatchertechnologies@gmail.com">eyecatchertechnologies@gmail.com</a></p>
 </main>
 </body>
 </html>
